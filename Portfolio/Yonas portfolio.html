@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #ff7e5f, #1e2a78);
+      color: #fff;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff7e5f, #1e2a78);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #1e2a78;
+      padding: 10px 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    .section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      padding: 20px;
+      border-radius: 10px;
+      backdrop-filter: blur(6px);
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background: #1e2a78;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header style="position:relative; display:flex; align-items:center; justify-content:center; gap:30px; padding:40px 20px; background:linear-gradient(90deg, #b45a44, #1e2a78); color:white;">
+    <img src="C:\Users\ETHIOPIA\Desktop\YON DESIGNS PNG.png" alt="Logo" style="height:100px; position:absolute; top:20px; left:20px;" />
+    <div style="width:150px; height:150px; border-radius:100%; overflow:hidden; border:1px solid; border-image: ">
+      <img src="C:\Users\ETHIOPIA\Desktop\photo.jpg" alt="Profile Photo" style="width:100%; height:100%; object-fit:cover;" />
+    </div>
+    <div style="text-align:left;">
+      <h1>Yonas Solomon</h1>
+      <p>Graphics Designer</p>
+    </div>
+  </header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>I am a passionate graphics designer with 2+ years of experience.</p>
+</section>
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Project 1</h3>
+      <img src="C:\Users\ETHIOPIA\Desktop\VD'S pizza png.png" alt="VD's Pizza Logo" style="width:100%; border-radius:8px; margin-bottom:10px;" />
+      <p>A mascot logo and branding which was designed for a restaurant.</p>
+    </div>
+    
+    <div class="card">
+      <h3>Project 2</h3>
+      <img src="C:\Users\ETHIOPIA\Desktop\badge_mockup.jpg" alt="Sunset properties" style="width:100%; border-radius:8px; margin-bottom:10px;" />
+      <p>A simple branding for a realestate.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Email: yonass852@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2025 Yonas Solomon</p>
+</footer>
+
+</body>
+</html>
